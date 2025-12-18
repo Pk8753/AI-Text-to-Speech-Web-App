@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎙️ AI Text-to-Speech Web App
 
-## Getting Started
+[![React](https://img.shields.io/badge/React-18.2.0-blue?logo=react)](https://reactjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-13.5.2-black?logo=next.js)](https://nextjs.org/)
+[![Material-UI](https://img.shields.io/badge/MUI-5.16.4-purple?logo=mui)](https://mui.com/)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-First, run the development server:
+---
 
+## 🌈 Overview
+
+Welcome to **AI Text-to-Speech**, a modern, vibrant web app that converts your text into **natural, high-quality speech** in real-time.  
+
+✨ Inspired by Instagram’s sleek and colorful aesthetic, this app features:  
+- Multiple **voice options**  
+- Customizable **vibe/tone** (Energetic, Calm, Motivational, Cheerful, Serious)  
+- Auto-generated **speech instructions**  
+- **Instant playback** and **downloadable audio**  
+
+---
+
+## 🚀 Features
+
+- **Enter any text** and convert it to speech with a single click.  
+- **Choose your voice** from a variety of unique AI voices.  
+- **Select a vibe or tone** to control the emotional delivery.  
+- **Download generated audio** as MP3.  
+- **Instagram-style UI** with glassmorphism, gradients, and hover effects.  
+- **Responsive design** for desktop and mobile devices.  
+- **Error handling** with alerts if something goes wrong.  
+
+---
+
+## 🎨 Screenshots
+
+![Landing Page](<img width="1679" height="965" alt="Screenshot 2025-12-18 at 4 18 06 PM" src="https://github.com/user-attachments/assets/40a48bc8-a0eb-43bc-bb1b-ce58b36776df" />)  
+*Vibrant UI with text input and voice selection*  
+
+![Error Screen](<img width="1680" height="906" alt="image" src="https://github.com/user-attachments/assets/e757056a-5731-4401-8d0f-5c81915b1d4b" />)  
+*InCase Error Occur*  
+
+---
+
+## ⚡ Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| **Next.js** | Server-side rendering & routing |
+| **React** | UI building |
+| **Material-UI** | Modern component library for stylish design |
+| **Node.js / Express** | Backend API (TTS generation) |
+| **Web Speech API / OpenAI / TTS API** | Real-time text-to-speech synthesis |
+| **Vite / Webpack** | Bundling and build tools |
+
+---
+
+## 🛠️ Installation
+
+1. **Clone the repository**
 ```bash
+git clone https://github.com/username/ai-text-to-speech.git
+cd ai-text-to-speech```
+
+2. **Install dependencies**
+```bash
+npm install
+# or
+yarn install
+
+
+3. **Create and store Api key**
+Create a .env.local file in the root directory and add your TTS API key:
+
+NEXT_PUBLIC_OPENAI_API_KEY=<your_tts_Open-aI_key>
+
+
+4. **Run the Development Servery**
+ 
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. ** Open in Browser**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open your browser and go to:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+http://localhost:3000
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+You should now see the AI Text-to-Speech web app running locally! 🎉
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+⚠️ Note: Never commit your .env.local file to GitHub. It contains sensitive information.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
